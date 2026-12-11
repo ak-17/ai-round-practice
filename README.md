@@ -6,7 +6,7 @@ whether code appears.
 
 This repo is a small banking app with failing tests, like the repo round. The same app is in several languages.
 
-▶️ Video walkthrough: **<VIDEO_LINK>**
+▶️ Video walkthrough: **https://youtu.be/hcR1Lsk9YVI** (premieres Sat 12 Dec 2026)
 
 ## Pick a language, ideally one you *don't* know
 In real rounds you may get a framework or language you've never used. Fixing code in an unfamiliar language,
